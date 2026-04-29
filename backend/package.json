@@ -1,0 +1,16 @@
+{
+  "name": "africreator-v7-backend",
+  "version": "7.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "latest",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "node-cron": "latest"
+  }
+}
